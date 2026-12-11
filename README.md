@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on an agentic workspace: chat with an AI agent that draws on a canvas and writes docs, while your team works alongside it in real time.<br><br>🌱 I’m currently learning AI <br>
+🔭 I’m currently working on Synora it's an agentic workspace: chat with an AI agent that draws on a canvas and writes docs, while your team works alongside it in real time.<br><br>🌱 I’m currently learning AI <br>
 
 
 # 💻 Tech Stack:
