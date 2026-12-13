@@ -1,4 +1,5 @@
 # 💫 About Me:
+My name is Abdallah, and I'm a MERN stack developer with a strong background in cybersecurity.
 🔭 I’m currently working on Synora it's an agentic workspace: chat with an AI agent that draws on a canvas and writes docs, while your team works alongside it in real time.<br><br>🌱 I’m currently learning AI <br>
 
 
