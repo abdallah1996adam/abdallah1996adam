@@ -14,6 +14,5 @@ My name is Abdallah, and I'm a MERN stack developer with a strong background in 
 ---
 [![](https://komarev.com/ghpvc/?username=abdallah1996adam&icon=0&color=0)](https://visitcount.itsvg.in)
 
-defde
 
 
