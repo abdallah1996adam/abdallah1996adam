@@ -1,9 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=200&section=header&text=abdallah1996adam&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full+Stack+Developer&descAlignY=60&descSize=22" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+🚀;React+%2B+Node.js+%2B+Cloud+☁️;Building things on the internet" alt="Typing SVG"/>
-<br/>
-<img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="400"/>
-</div>
+
 
 ## ⌨️ About Me
 
