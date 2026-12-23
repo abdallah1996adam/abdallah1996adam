@@ -31,6 +31,9 @@
 </p>
 
 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=abdallah1996adam&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=abdallah1996adam&theme=dark&hide_border=false)<br/>
 
 
 
